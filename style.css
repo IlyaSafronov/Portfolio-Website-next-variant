@@ -54,6 +54,12 @@ body {
       color: #333;
       border: none;
       border-radius: 10px;
+      &:hover {
+        cursor: pointer;
+        background-color: #ffffff00;
+        border: 1px solid #fff;
+        color: #fff;
+      }
     }
   }
 }
